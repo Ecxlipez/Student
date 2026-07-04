@@ -1,0 +1,1 @@
+javac -classpath c:\javaeg\app1\pl2\classes;. *.java

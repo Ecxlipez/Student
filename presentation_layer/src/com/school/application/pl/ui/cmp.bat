@@ -1,0 +1,1 @@
+javac -classpath c:\javaeg\app1\presentation_layer\dependencies\*;c:\javaeg\app1\presentation_layer\classes;. -d c:\javaeg\app1\presentation_layer\classes *.java

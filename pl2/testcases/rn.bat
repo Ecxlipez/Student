@@ -1,0 +1,1 @@
+java -classpath c:\javaeg\app1\pl2\classes;c:\javaeg\app1\pl2\dependencies\*;. StudentUITestCase

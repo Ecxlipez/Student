@@ -1,0 +1,1 @@
+javac -classpath c:\javaeg\app1\dl2\classes;c:\javaeg\app1\datalayer_implementations\dist\*;c:\javaeg\app1\datalayer_interfaces\dist\*;. -d c:\javaeg\app1\dl2\classes *.java
